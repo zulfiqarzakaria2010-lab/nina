@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nama Nina</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+      font-family: Arial, sans-serif;
+      cursor: pointer;
+    }
+    #nina {
+      font-size: 48px;
+      color: #ff4081;
+      display: none;
+    }
+  </style>
+</head>
+<body onclick="showNina()">
+  <div id="nina">Nina</div>
+
+  <script>
+    function showNina() {
+      const nina = document.getElementById('nina');
+      nina.style.display = 'block';
+    }
+  </script>
+</body>
+</html>
